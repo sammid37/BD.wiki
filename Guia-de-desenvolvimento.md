@@ -57,15 +57,32 @@ Em resumo, os padrões de commit podem ser:
 
 > Categoria pode ser: feat, feature, hotfix, update, refatoração e etc
 
+# 🎯 Sobre as issues
+
+As issues servem para descrever os requisitos de determinadas funcionalidades do projeto como também acompanhar o desenvolvimento do projeto como um todo através das Milestones e Labels.
+
+![image](https://github.com/sammid37/BD/assets/23618006/04c2d9b3-67ec-4526-8184-696833c7d5ec)
+
+## Labels
+
+Servem para indicar o nível de prioridade de determinado conjunto de requisitos (baixa, média ou alta), status de desenvolvimento (to dev, developing, pull request e done) e outras características. 
+
+## Milestones
+
+Indica o progresso do projeto dentro de um marco.
+
+## Comentários da Issue
+
+Podem ser utilizadas para anexar evidências de desenvolvimento, dúvidas, sinalizar sobre o desenvolvimento de uma funcionalidade em um outra issue e etc. 
+
+
 # 🍃 Como realizar Pull Request (PR)
 
 Um Pull Request é uma proposta de alteração de código que você envia para um repositório de destino. Ele é utilizado quando você fez alterações em um branch específico do seu repositório (normalmente um branch de recurso ou uma ramificação de correção de bug) e deseja que essas alterações sejam incorporadas ao branch principal (ou qualquer outro branch alvo) do repositório.
 
-## Antes de realizar o PR
-
-1. Remover a label `Developing` da issue que está atuando para `Pull Request`;
+1. Remova a label `Developing` da issue que está atuando para `Pull Request`;
 2. Criar PR
-  a. Anexar nos comentários dopróprio PR o que foi feito, pode incluir uma descrição e/ou imagens;
+  a. Anexar nos comentários do próprio PR o que foi feito, pode incluir uma descrição e/ou imagens;
   b. Marcar na issue backlog #1 ou #2 o que foi concluído
   c. Informar branch `base`(selecionar master-1 ou master-2 e a branch de `compare`, no caso, a branch com suas alterações)
   d. Adicionar Labels relevantes (se necessário) e Milestones (Parte 1 ou Parte 2)

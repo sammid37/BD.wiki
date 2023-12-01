@@ -76,6 +76,9 @@ Um Pull Request é uma proposta de alteração de código que você envia para u
 
 3. Aprovar MR 
 
+![image](https://github.com/sammid37/BD/assets/23618006/6883781b-ed9c-406f-846f-0ead4122469a)
+
+
 # 🐱‍💻 Comandos úteis de Git
 
 ## Essencial

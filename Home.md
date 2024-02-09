@@ -12,5 +12,5 @@ Aplicação para gerenciar vendas de uma loja e controles de recargas de cliente
 * Connection
 
 # Guias 
-* Primeiros passos (em breve)
+* [Primeiros passos](https://github.com/sammid37/BD/wiki/Primeiros-passos)
 * [Guia de Desenvolvimento](https://github.com/sammid37/BD/wiki/Guia-de-desenvolvimento)

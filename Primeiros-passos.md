@@ -37,6 +37,17 @@ Em breve.
 # compile todos os arquivos java
 javac *.java
 
-# execute a classe main
+# execute a classe main mudando os caminhos
 java -cp "C:\Users\saman\OneDrive\Documentos\UFPB\BD\;C:\Users\saman\OneDrive\Documentos\UFPB\BD\resources\mysql-connector-j-8.2.0.jar" Main
 ```
+
+## Caso não consiga executar a Main do Projeto
+
+1. Verifique de iniciar a conexão no MySQL Workbench;
+2. Verifique de executar a 2ª linha do arquivo `script.sql`: `use projetoBD`;
+3. Verifique que a tabela/entidade que você está trabalhando já foi criada;
+   a. Caso já tenha sido criada, execute um comando `SELECT` nessa tabela;
+   b. Caso não, crie a tabela escrevendo o script e execute-o, em seguida, execute um comando `SELECT`
+4. Agora, tente executar novamente a Main
+
+> Caso ainda não consiga, reuna-se com a equipe para discutir o problema
